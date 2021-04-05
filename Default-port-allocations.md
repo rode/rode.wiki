@@ -1,4 +1,4 @@
-A list of ports used by Rode and related services. For the purposes of easier local development, when starting a new component try to pick a port that isn't already in use: 
+A list of ports used by Rode and related services. When starting a new component try to pick a port that isn't already in use -- this makes running the entire stack on a single instance easier. 
 
 | service                  | ports                          |
 |--------------------------|--------------------------------|
