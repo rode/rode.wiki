@@ -9,7 +9,7 @@ A list of ports used by Rode and related services. For the purposes of easier lo
 | `collector-build`        | `8082` (gRPC), `8083` (HTTP)   |
 | `collector-sonarqube`    | `8080`                         |
 | `collector-coverity`     | `8081`                         |
-| `collector-Clair`        | `8081`                         |
+| `collector-clair`        | `8081`                         |
 | `new-collector-template` | `1233` (gRPC), `1234` (HTTP)   |
 | Open Policy Agent        | `8181`                         |
 | Elasticsearch            | `9200`, `9300`                 |
