@@ -2,7 +2,7 @@ A list of ports used by Rode and related services. When starting a new component
 
 | service                  | ports                          |
 |--------------------------|--------------------------------|
-| `rode`                   | `50051` (gRPC), `50052` (HTTP) |
+| `rode`                   | `50051`                        |
 | `grafeas-elasticsearch`  | `8080`                         |
 | `rode-ui`                | `3000`                         |
 | `collector-harbor`       | `8080`                         |
