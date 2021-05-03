@@ -6,7 +6,7 @@ A list of ports used by Rode and related services. When starting a new component
 | `grafeas-elasticsearch`  | `8080`                         |
 | `rode-ui`                | `3000`                         |
 | `collector-harbor`       | `8080`                         |
-| `collector-build`        | `8082` (gRPC), `8083` (HTTP)   |
+| `collector-build`        | `8082`                         |
 | `collector-sonarqube`    | `8080`                         |
 | `collector-coverity`     | `8081`                         |
 | `collector-clair`        | `8081`                         |
