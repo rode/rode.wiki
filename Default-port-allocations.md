@@ -10,7 +10,9 @@ A list of ports used by Rode and related services. When starting a new component
 | `collector-sonarqube`    | `8080`                         |
 | `collector-coverity`     | `8081`                         |
 | `collector-clair`        | `8081`                         |
+| `collector-tfsec`        | `8083`                         |
 | `new-collector-template` | `1233` (gRPC), `1234` (HTTP)   |
+| `enforcer-k8s`           | `8001`                         |
 | Open Policy Agent        | `8181`                         |
 | Elasticsearch            | `9200`, `9300`                 |
 | Kibana                   | `5601`                         |
